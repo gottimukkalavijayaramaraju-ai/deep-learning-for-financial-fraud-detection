@@ -1,0 +1,12 @@
+Threshold: 0.9486
+ROC-AUC: 0.9780
+PR-AUC: 0.8718
+
+              precision    recall  f1-score   support
+
+       Legit     0.9973    0.9995    0.9984      7422
+       Fraud     0.9355    0.7436    0.8286        78
+
+    accuracy                         0.9968      7500
+   macro avg     0.9664    0.8715    0.9135      7500
+weighted avg     0.9967    0.9968    0.9966      7500
